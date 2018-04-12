@@ -7,7 +7,8 @@ Welcome to the linux wiki!
 #1 [Fix oprofile broken - Unable to obtain cpu_type ](https://github.com/liyi-ibm/linux/issues/1)   
 #2 [Fix Watchdog detected Hard LOCKUP when booting P9](https://github.com/liyi-ibm/linux/issues/2)
 
-## Passed Test (On top of CentOS7.2 user space)
+## Passed Test (On top of CentOS7.2 user space)    
+
 <paste test report and test case links>
 
 ## Known issues
